@@ -31,7 +31,7 @@ jobs:
       #       どの程度頻度があるか把握する上で通知設定をしている。
       - name: Slack Notification on Success
         if: steps.auto-commit-action.outputs.changes_detected == 'true'
-        uses: rtCamp/action-slack-notify@33ca3be66c6f378fe1610fd1d5258632dbed5e58 # v2.4.0
+        uses: rtCamp/action-slack-notify@06cc13f74fa8d4d2296c09455d91e9453e4025f4 # v2.4.1
         env:
           SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK }}
           SLACK_MSG_AUTHOR: ' '
